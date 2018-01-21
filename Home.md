@@ -53,13 +53,3 @@ https://drive.google.com/file/d/1jtxmFpJkpx-YQWTCDTRLCLhnjD5S2vfE/view?usp=shari
 6. Опсание игр:
 7. Игра “Найди соответствие” [(Описание)](https://github.com/AndyRadionov/ChildEduGame/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B3%D1%80#%D0%98%D0%B3%D1%80%D0%B0-%D0%9D%D0%B0%D0%B9%D0%B4%D0%B8-%D1%81%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B5)
 
-
-***
-### Интересные приложение для вдохновения:
-https://play.google.com/store/apps/details?id=com.kidsappbox.kidslearninggame
-https://play.google.com/store/apps/details?id=com.heyclay.abc.ru
-https://play.google.com/store/apps/details?id=net.bratangames.alphabet адски нубское приложение с БАГАМИ
-https://play.google.com/store/apps/details?id=jqsoft.games.kids.alphabet 
-https://play.google.com/store/apps/details?id=com.oki.alphabetnew 
-https://play.google.com/store/apps/details?id=com.dungelin.englishforkids 
-
